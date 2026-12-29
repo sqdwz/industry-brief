@@ -1,68 +1,86 @@
 {
   "type": "daily",
-  "date": "2026-11-23",
-  "generated_at": "2026-11-23T12:10:26+08:00",
-  "title": "行业日报｜2026-11-23",
-  "summary": "严格过去24小时内未检索到足够可独立核实且未重复的GIS、AI及测绘无人机首发消息。本期仅保留两条近期官方AI技术动态，并明确其时效限制；GIS和测绘方向不以旧闻凑数。",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T12:13:15+08:00",
+  "title": "行业日报｜2026-12-29",
+  "summary": "海南城市更新配套政策、湖北资金平衡机制及轻量文档OCR。",
   "sections": [
     {
-      "category": "城市更新/GIS",
-      "item_ids": [],
-      "note": "本次未检索到满足时效及来源要求的非重复动态"
+      "name": "城市更新/GIS",
+      "summary": "海南规划及登记配套政策、湖北更新资金平衡机制。"
     },
     {
-      "category": "AI模型与工具",
-      "item_ids": [
-        1,
-        2
-      ]
+      "name": "AI模型与工具",
+      "summary": "DT-OCR-1.0文档结构化识别。"
     },
     {
-      "category": "测绘/无人机",
-      "item_ids": [],
-      "note": "本次未检索到满足时效及来源要求的非重复动态"
+      "name": "测绘/无人机",
+      "summary": "本轮未筛出满足时效与质量要求的条目。"
     }
   ],
   "items": [
     {
       "id": 1,
-      "category": "AI模型与工具",
-      "title": "OpenAI发布MedChemBench，评测AI对药物候选物的实验决策能力",
-      "summary": "OpenAI发布MedChemBench基准，评估模型读取分子结构、理解实验结果以及选择下一轮测试化合物的能力。官方页面检索显示约11月21日发布，精确时刻未确认。",
-      "impact": "GIS Agent评测可借鉴其任务级、可验证决策指标，建立宗地叠加、地类判定、坐标转换等任务的标准答案与误差统计。",
-      "publisher": "OpenAI",
-      "publish_date": "2026-11-21",
-      "url": "https://openai.com/index/introducing-medchembench/",
-      "image_url": null,
-      "verification_status": "official_date_approximate_outside_strict_24h"
+      "category": "城市更新/GIS",
+      "title": "海南解读城市更新十条措施及五张清单",
+      "summary": "12月28日省新闻办发布会解读规划弹性、土地混合利用、登记服务和资源组合供应等措施。",
+      "impact": "金山寺、向阳片区可建立政策适用性核查表，核对现状指标、权属及规划条件；具体适用以正式文件为准。",
+      "publisher": "南海网",
+      "publish_date": "2026-12-28",
+      "url": "https://m.hinews.cn/page?m=1&n=2853040&s=1044",
+      "image_url": null
     },
     {
       "id": 2,
+      "category": "城市更新/GIS",
+      "title": "湖北解读城市更新十五五规划的资金平衡机制",
+      "summary": "12月28日报道省政府新闻办对既有规划的解读，强调城市尺度投入产出平衡及群众参与。规划本身于8月印发。",
+      "impact": "片区策划应同步测算征收成本、存量资产收益和公共设施投入。",
+      "publisher": "21世纪经济报道",
+      "publish_date": "2026-12-28",
+      "url": "https://finance.eastmoney.com/a/202612283965859467.html",
+      "image_url": null
+    },
+    {
+      "id": 3,
       "category": "AI模型与工具",
-      "title": "OpenAI披露针对对抗性蒸馏的模型安全防护措施",
-      "summary": "OpenAI介绍对抗性蒸馏风险及针对受保护推理信息提取的检测与防御机制，包括分类器、对抗测试和API保护。官方页面检索显示约11月21日发布，精确时刻未确认。",
-      "impact": "对共享地图或CAD插件使用外部AI接口，应做好密钥隔离、调用配额、日志审计和第三方模型来源核查；不得把模型输出直接视为可靠成果。",
-      "publisher": "OpenAI",
-      "publish_date": "2026-11-21",
-      "url": "https://openai.com/index/combatting-adversarial-distillation/",
-      "image_url": null,
-      "verification_status": "official_date_approximate_outside_strict_24h"
+      "title": "DT-OCR-1.0开放文档识别模型",
+      "summary": "官方模型卡确认0.8B模型支持文字、表格及公式识别，配合版面分析可导出结构化数据；12月29日09:57北京时间的报道确认近期发布。",
+      "impact": "可用脱敏评估表、扫描件测试表格结构及数字识别，人工复核面积和补偿数据。",
+      "publisher": "inclusionAI / AI Weekly",
+      "publish_date": "2026-12-29",
+      "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+      "image_url": null
     }
   ],
   "recommended_reading": null,
-  "industry_observation": "AI行业开始将评测重点从单一模型能力扩展到任务决策质量与模型供应链安全；GIS与测绘场景同样需要可复核数据和可审计工具链。",
-  "weekly_tool": "建立一套GIS Agent最小回归测试：10项固定ArcPy/PostGIS任务，记录输入数据版本、标准结果、容差、执行耗时、人工复核和权限调用。",
+  "industry_observation": "更新项目需要同时管理空间指标、权属状态和资金平衡；文档识别可降低录入成本，但不能替代权属核查。",
+  "weekly_tool": {
+    "name": "DT-OCR-1.0",
+    "summary": "用脱敏的20页表格测试字段准确率、合计误差与人工复核时间。",
+    "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0"
+  },
   "sources": [
     {
-      "publisher": "OpenAI",
-      "publish_date": "2026-11-21",
-      "url": "https://openai.com/index/introducing-medchembench/"
+      "publisher": "南海网",
+      "url": "https://m.hinews.cn/page?m=1&n=2853040&s=1044"
     },
     {
-      "publisher": "OpenAI",
-      "publish_date": "2026-11-21",
-      "url": "https://openai.com/index/combatting-adversarial-distillation/"
+      "publisher": "21世纪经济报道",
+      "url": "https://finance.eastmoney.com/a/202612283965859467.html"
+    },
+    {
+      "publisher": "inclusionAI / AI Weekly",
+      "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0"
+    },
+    {
+      "publisher": "中国新闻网",
+      "url": "https://www.chinanews.com/sh/2026/12-28/10756156.shtml"
+    },
+    {
+      "publisher": "AI Weekly",
+      "url": "https://aiweekly.co/alerts/ant-groups-inclusionai-open-sources-dt-ocr-10-08b-document-parser-leads"
     }
   ],
-  "quality_note": "11月23日12:10（北京时间）检索。两条来源为官方近期文章，但约11月21日发布，均不满足严格过去24小时；未找到足够可靠的新GIS或无人机消息，故仅收录2条，不声称为24小时首发。"
+  "coverage_note": "检索12月28日12:13至29日12:13北京时间；收录3条有明确窗口内报道的动态，OCR官方模型卡未标精确发布时间。山东低空办法报道早于窗口，广州草案报道早于窗口，未纳入。测绘/无人机检索未筛出符合时效及质量要求的条目。海南政策全文尚未取得，按发布会报道归纳。仓库近期5份文件已读取去重；11月24日至12月28日历史缺口不补造。"
 }
