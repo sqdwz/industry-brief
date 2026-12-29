@@ -1,9 +1,9 @@
 {
   "type": "daily",
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T12:13:15+08:00",
+  "generated_at": "2026-12-29T23:20:24+08:00",
   "title": "行业日报｜2026-12-29",
-  "summary": "海南城市更新配套政策、湖北资金平衡机制及轻量文档OCR。",
+  "summary": "海南城市更新配套政策、湖北资金平衡机制及轻量文档OCR。 晚间补充全双工语音模型技术报告动态。",
   "sections": [
     {
       "name": "城市更新/GIS",
@@ -11,7 +11,7 @@
     },
     {
       "name": "AI模型与工具",
-      "summary": "DT-OCR-1.0文档结构化识别。"
+      "summary": "DT-OCR-1.0文档结构化识别。 补充LLaDA3.0-Live技术报告。"
     },
     {
       "name": "测绘/无人机",
@@ -51,6 +51,17 @@
       "publish_date": "2026-12-29",
       "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
       "image_url": null
+    },
+    {
+      "id": 4,
+      "category": "AI模型与工具",
+      "title": "LLaDA3.0-Live官方仓库补充全双工语音模型技术报告",
+      "summary": "12月29日15:58北京时间，官方仓库补充技术报告链接与引用信息。模型支持中英双语边听边说、打断和异步任务委派。初始发布为12月28日，本条为今日技术报告更新。",
+      "impact": "可作为语音工作助手的研究候选，需独立评估延迟、识别效果和硬件需求，团队自报指标不能代替本机测试。",
+      "publisher": "inclusionAI",
+      "publish_date": "2026-12-29",
+      "url": "https://github.com/inclusionAI/LLaDA3.0-Live",
+      "image_url": null
     }
   ],
   "recommended_reading": null,
@@ -80,7 +91,11 @@
     {
       "publisher": "AI Weekly",
       "url": "https://aiweekly.co/alerts/ant-groups-inclusionai-open-sources-dt-ocr-10-08b-document-parser-leads"
+    },
+    {
+      "publisher": "inclusionAI",
+      "url": "https://github.com/inclusionAI/LLaDA3.0-Live"
     }
   ],
-  "coverage_note": "检索12月28日12:13至29日12:13北京时间；收录3条有明确窗口内报道的动态，OCR官方模型卡未标精确发布时间。山东低空办法报道早于窗口，广州草案报道早于窗口，未纳入。测绘/无人机检索未筛出符合时效及质量要求的条目。海南政策全文尚未取得，按发布会报道归纳。仓库近期5份文件已读取去重；11月24日至12月28日历史缺口不补造。"
+  "coverage_note": "检索12月28日12:13至29日12:13北京时间；收录3条有明确窗口内报道的动态，OCR官方模型卡未标精确发布时间。山东低空办法报道早于窗口，广州草案报道早于窗口，未纳入。测绘/无人机检索未筛出符合时效及质量要求的条目。海南政策全文尚未取得，按发布会报道归纳。仓库近期5份文件已读取去重；11月24日至12月28日历史缺口不补造。 晚间手动续查保留午间已核条目，补充今日15:58官方技术报告提交；未为凑数增加无原始日期的动态。"
 }
